@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="192dp"
+    android:viewportWidth="192"
+    android:viewportHeight="192">
+
+    <!-- Background circle -->
+    <path
+        android:fillColor="#FF6B9D"
+        android:pathData="M96,0 C149.8,0 192,42.2 192,96 C192,149.8 149.8,192 96,192 C42.2,192 0,149.8 0,96 C0,42.2 42.2,0 96,0 Z"/>
+
+    <!-- Shield background -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M96,25 C96,25 60,40 60,75 C60,110 96,155 96,155 C96,155 132,110 132,75 C132,40 96,25 96,25 Z"/>
+
+    <!-- Block icon (circle with cross) -->
+    <path
+        android:fillColor="#FF6B9D"
+        android:pathData="M96,60 C111.47,60 124,72.53 124,88 C124,103.47 111.47,116 96,116 C80.53,116 68,103.47 68,88 C68,72.53 80.53,60 96,60 Z"/>
+
+    <!-- Cross line 1 -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M85,78 L107,98"/>
+
+    <!-- Cross line 2 -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M107,78 L85,98"/>
+</vector>
+
+

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">키즈 SMS &amp; 미등록 번호 차단</string>
+    <string name="permission_needed">SMS 포워딩을 위해 권한이 필요합니다.</string>
+
+    <!-- Main Screen -->
+    <string name="title">키즈 SMS &amp; 미등록 번호 차단</string>
+    <string name="logs_button">로그</string>
+    <string name="settings_button">설정</string>
+
+    <!-- Forwarding Settings -->
+    <string name="forwarding_settings">포워딩 설정</string>
+    <string name="grant_permissions">메시징 권한 요청</string>
+    <string name="forward_to_phone">전달할 전화번호</string>
+    <string name="forward_to_email">전달할 이메일</string>
+    <string name="smtp_host">SMTP 호스트</string>
+    <string name="smtp_port">SMTP 포트</string>
+    <string name="smtp_username">SMTP 사용자명</string>
+    <string name="smtp_password">SMTP 비밀번호 / 앱 비밀번호</string>
+    <string name="use_starttls">STARTTLS 사용</string>
+
+    <!-- Keyword Rules -->
+    <string name="keyword_rules">키워드 규칙</string>
+    <string name="keywords">키워드 (쉼표로 구분)</string>
+    <string name="match_mode">매칭 모드</string>
+    <string name="when_matched">매칭될 때</string>
+    <string name="when_not_matched">매칭되지 않을 때</string>
+    <string name="keyword_send_policy">키워드 동작</string>
+    <string name="policy_send_when_matched">매칭된 경우만 전달</string>
+    <string name="policy_send_when_unmatched">매칭되지 않은 경우만 전달</string>
+    <string name="keyword_send_policy_hint">반대 경우는 자동으로 차단됩니다.</string>
+
+    <!-- Common Actions -->
+    <string name="forwarding_enabled">포워딩 활성화</string>
+    <string name="block_unknown_calls">미등록 번호 차단</string>
+    <string name="send_boot_sms">부팅 확인 SMS 전송</string>
+    <string name="save">저장</string>
+    <string name="permissions_granted">권한이 허용되었습니다</string>
+    <string name="please_grant_sms">SMS 권한을 허용해주세요</string>
+    <string name="unknown_blocking_enabled">미등록 번호 차단이 활성화됨</string>
+    <string name="contacts_required">전화번호 차단을 위해 연락처 권한이 필요합니다</string>
+    <string name="call_screening_required">이 앱을 통화 필터링 앱으로 설정해주세요</string>
+    <string name="call_screening_unavailable">이 기기에서는 통화 필터링을 사용할 수 없습니다</string>
+    <string name="blocking_needs_perms">미등록 번호 차단을 위해 연락처 권한과 통화 필터링 역할이 필요합니다</string>
+    <string name="settings_saved">설정이 저장되었습니다</string>
+
+    <!-- Logs Screen -->
+    <string name="refresh_logs">로그 새로고침</string>
+    <string name="clear_logs">로그 삭제</string>
+    <string name="log_time">시간</string>
+    <string name="log_from">발신자</string>
+    <string name="log_preview">미리보기</string>
+    <string name="log_decision">결정</string>
+    <string name="log_sms_email">SMS / 이메일</string>
+</resources>
+
+

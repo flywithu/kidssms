@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">Kids SMS &amp; Unknown Phone Blocker</string>
+    <string name="permission_needed">SMS permissions are required for forwarding.</string>
+
+    <!-- Main Screen -->
+    <string name="title">Kids SMS &amp; Unknown Phone Blocker</string>
+    <string name="logs_button">Logs</string>
+    <string name="settings_button">Settings</string>
+
+    <!-- Forwarding Settings -->
+    <string name="forwarding_settings">Forwarding Settings</string>
+    <string name="grant_permissions">Grant Messaging Permissions</string>
+    <string name="forward_to_phone">Forward To Phone</string>
+    <string name="forward_to_email">Forward To Email</string>
+    <string name="smtp_host">SMTP Host</string>
+    <string name="smtp_port">SMTP Port</string>
+    <string name="smtp_username">SMTP Username</string>
+    <string name="smtp_password">SMTP Password / App Password</string>
+    <string name="use_starttls">Use STARTTLS</string>
+
+    <!-- Keyword Rules -->
+    <string name="keyword_rules">Keyword Rules</string>
+    <string name="keywords">Keywords (comma separated)</string>
+    <string name="match_mode">Match mode</string>
+    <string name="when_matched">When matched</string>
+    <string name="when_not_matched">When not matched</string>
+    <string name="keyword_send_policy">Keyword action</string>
+    <string name="policy_send_when_matched">Send only matched</string>
+    <string name="policy_send_when_unmatched">Send only unmatched</string>
+    <string name="keyword_send_policy_hint">The opposite case is blocked automatically.</string>
+
+    <!-- Common Actions -->
+    <string name="forwarding_enabled">Forwarding enabled</string>
+    <string name="block_unknown_calls">Block unknown calls</string>
+    <string name="send_boot_sms">Send boot confirmation SMS</string>
+    <string name="save">Save</string>
+    <string name="permissions_granted">Permissions granted</string>
+    <string name="please_grant_sms">Please grant SMS permissions</string>
+    <string name="unknown_blocking_enabled">Unknown caller blocking enabled</string>
+    <string name="contacts_required">Contacts permission is required for call blocking</string>
+    <string name="call_screening_required">Set this app as call screening app to enable blocking</string>
+    <string name="call_screening_unavailable">Call screening role is not available on this device</string>
+    <string name="blocking_needs_perms">Unknown caller blocking needs Contacts permission and call screening role</string>
+    <string name="settings_saved">Settings saved</string>
+
+    <!-- Logs Screen -->
+    <string name="refresh_logs">Refresh Logs</string>
+    <string name="clear_logs">Clear Logs</string>
+    <string name="log_time">Time</string>
+    <string name="log_from">From</string>
+    <string name="log_preview">Preview</string>
+    <string name="log_decision">Decision</string>
+    <string name="log_sms_email">SMS / Email</string>
+</resources>
